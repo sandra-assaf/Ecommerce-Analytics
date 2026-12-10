@@ -1,5 +1,6 @@
-SELECT COUNT(*) from events;
+SELECT COUNT(*) FROM events;
 
-SELECT event_type as 'Event type', COUNT(event_type) AS Instances
-FROM events,
-GROUP by(event_type);
+SELECT event_type AS "Event type",
+COUNT(event_type) AS Instances
+FROM events
+GROUP BY event_type;
