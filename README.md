@@ -17,7 +17,7 @@ DuckDB, SQL, GitHub Projects for the backlog.
 
 ## Questions
 1. What share of viewers add to cart, and what share of those buy?
-2. Which categories and brands lose the most shoppers between cart and purchase?
+2. Which brands lose the most shoppers between cart and purchase?
 3. How does the funnel change by month (does the holiday season look different)?
 
 ## Status
