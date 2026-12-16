@@ -11,7 +11,6 @@ Each row is one event:
   - cart
   - remove_from_cart
   - purchase
-with product, brand, price, user and session.
 
 ## Tools
 DuckDB, SQL, GitHub Projects for the backlog.
