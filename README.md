@@ -1,4 +1,4 @@
-# cosmetics-sql
+# Ecommerce Analytics
 
 Where do shoppers drop off between viewing a product and buying it, and what could a product team do about it?
 
