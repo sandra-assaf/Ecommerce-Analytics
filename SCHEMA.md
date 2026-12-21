@@ -2,7 +2,7 @@
 
 ## Table: `events`
 
-One row per user action on a cosmetics shop, December 2019 (UTC). About 3.53 million rows.
+One row per user action on a cosmetics shop, October 2019 to February 2020 (UTC, five months). About 20.7 million rows.
 
 | column | type | meaning | watch out for |
 |---|---|---|---|
